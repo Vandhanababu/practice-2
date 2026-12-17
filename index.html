@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Life Organizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>StudySpace ✨</h2>
+        <button id="themeBtn">🌙</button>
+    </nav>
+
+    <main>
+        <section class="welcome">
+            <h1>Make Every Day Count! 🚀</h1>
+            <p>Plan your day. Focus on your goals. Achieve more.</p>
+        </section>
+
+        <section class="dashboard">
+            <div class="card">
+                <h3>📚 My Tasks</h3>
+                <input id="taskInput" placeholder="Enter a new task">
+                <button onclick="addTask()">Add Task</button>
+                <ul id="taskList"></ul>
+            </div>
+
+            <div class="card">
+                <h3>⏳ Focus Timer</h3>
+                <h1 id="timer">25:00</h1>
+                <button onclick="startTimer()">Start</button>
+                <button onclick="resetTimer()">Reset</button>
+            </div>
+
+            <div class="card">
+                <h3>📊 My Progress</h3>
+                <h1 id="progress">0%</h1>
+                <p>Tasks completed</p>
+            </div>
+
+            <div class="card">
+                <h3>📝 Quick Notes</h3>
+                <textarea id="notes" placeholder="Write your notes here..."></textarea>
+                <button onclick="saveNotes()">Save Notes</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made with ❤️ for productive students</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
